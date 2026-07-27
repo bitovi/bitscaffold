@@ -34,7 +34,7 @@
   "dependencies": {
     "@bitovi/sequelize-querystring-parser": "^0.1.6",
     "@koa/cors": "^4.0.0",
-    "@koa/router": "^12.0.0",
+    "@koa/router": "^15.7.0",
     "@sequelize/core": "^7.0.0-alpha.10",
     "@types/jsonapi-serializer": "^3.6.5",
     "can-query-logic": "^1.2.4",
@@ -53,7 +53,7 @@
     "koa-compose": "^4.1.0",
     "koa-connect": "^2.1.0",
     "koa-mount": "^4.0.0",
-    "path-to-regexp": "^6.2.1",
+    "path-to-regexp": "^8.4.2",
     "reflect-metadata": "^0.1.13",
     "sequelize": "^6.25.3",
     "signale": "^1.4.0",
