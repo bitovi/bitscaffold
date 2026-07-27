@@ -33,7 +33,7 @@
   "homepage": "https://github.com/bitovi/bitscaffold#readme",
   "dependencies": {
     "@bitovi/sequelize-querystring-parser": "^0.1.6",
-    "@koa/cors": "^4.0.0",
+    "@koa/cors": "^5.0.0",
     "@koa/router": "^12.0.0",
     "@sequelize/core": "^7.0.0-alpha.10",
     "@types/jsonapi-serializer": "^3.6.5",
